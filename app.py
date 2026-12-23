@@ -140,7 +140,7 @@ if "active_tab" not in st.session_state:
 
 if "items" not in st.session_state:
     st.session_state["items"] = [
-        {"barang": "Nasi box", "divisi": "Konsumsi", "qty": 100, "harga": 25000},
+        {"barang": "Nasi box", "divisi": "Konsumsi", "qty": 10, "harga": 25000},
         {"barang": "Air mineral", "divisi": "Konsumsi", "qty": 10, "harga": 40000},
         {"barang": "Honor MC", "divisi": "Acara", "qty": 1, "harga": 500000},
         {"barang": "Banner", "divisi": "Perlengkapan", "qty": 2, "harga": 150000},
@@ -162,7 +162,7 @@ if "transaksi" not in st.session_state:
 
 if "pagu_divisi" not in st.session_state:
     st.session_state.pagu_divisi = {
-        "Konsumsi": 4000000,
+        "Konsumsi": 500000,
         "Acara": 500000,
         "Perlengkapan": 400000,
     }
