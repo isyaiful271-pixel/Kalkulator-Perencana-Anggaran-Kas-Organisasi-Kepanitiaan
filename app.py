@@ -163,7 +163,7 @@ if "transaksi" not in st.session_state:
 if "pagu_divisi" not in st.session_state:
     st.session_state.pagu_divisi = {
         "Konsumsi": 4000000,
-        "Acara": 650000,
+        "Acara": 500000,
         "Perlengkapan": 400000,
     }
 
