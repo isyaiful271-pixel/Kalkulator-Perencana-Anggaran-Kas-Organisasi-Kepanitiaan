@@ -155,7 +155,7 @@ if "pakai_tak_terduga" not in st.session_state:
 if "transaksi" not in st.session_state:
     st.session_state.transaksi = [
         {"tanggal": "01/12", "keterangan": "Iuran peserta", "jenis": "Masuk", "divisi": "", "nominal": 5000000},
-        {"tanggal": "03/12", "keterangan": "Nasi box", "jenis": "Keluar", "divisi": "Konsumsi", "nominal": 2500000},
+        {"tanggal": "03/12", "keterangan": "Nasi box", "jenis": "Keluar", "divisi": "Konsumsi", "nominal": 250000},
         {"tanggal": "05/12", "keterangan": "Honor MC", "jenis": "Keluar", "divisi": "Acara", "nominal": 400000},
         {"tanggal": "06/12", "keterangan": "Cetak banner", "jenis": "Keluar", "divisi": "Perlengkapan", "nominal": 400000},
     ]
