@@ -340,7 +340,7 @@ with col2:
         with t2:
             jenis = st.selectbox("Jenis", ["Keluar", "Masuk"])
         keterangan = st.text_input("Keterangan", placeholder="Cetak banner")
-        divisi_kas = st.selectbox("Divisi (jika keluar)", ["Perlengkapan", "Konsumsi", "Acara", "-"])
+        divisi_kas = st.selectbox("Divisi (jika keluar)", ["Perlengkapan", "Konsumsi", "Acara", "Lainnya", "-"])
         nominal = st.number_input("Nominal (Rp)", min_value=0, step=10000, value=0)
 
         simpan_kas = st.form_submit_button("Simpan transaksi", use_container_width=True)
